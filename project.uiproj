@@ -1,0 +1,6 @@
+{
+  "Name": "Project_VLNT_Invoice",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}

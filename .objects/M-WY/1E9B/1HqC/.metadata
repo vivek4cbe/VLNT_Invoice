@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Browser",
+  "Type": "Screen",
+  "Id": "1HqCqm-P4UaMlZaFkLCKsg",
+  "Reference": "QwnzDV7L9kSlMobqKAS_Mw/1HqCqm-P4UaMlZaFkLCKsg",
+  "ParentRef": "QwnzDV7L9kSlMobqKAS_Mw/1E9BFdHJu0uiYLCcgyLgLg",
+  "Created": "2025-10-08T05:18:10.4741125Z",
+  "Updated": "2025-10-08T05:18:10.4741125Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
